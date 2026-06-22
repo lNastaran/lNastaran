@@ -1,13 +1,13 @@
 <div align="center">
 
-# Hi there 👋
+# Hi there 👋, I'm Nastaran 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/nastaran-rasouli/)
 
 </div>
 
 ## About Me
-Unity/VR developer exploring AI/ML.
+A Unity/VR developer exploring AI/ML.
 
 ## Tech
 
